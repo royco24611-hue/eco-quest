@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ציד העלים: איכות הסביבה</title>
-<meta name="description" content="מצגת קצרה על איכות הסביבה ומשחק כיתתי חי: סורקים ברקוד, עונים על שאלות ופותחים תיבות הפתעה.">
+<meta name="description" content="מצגת במדעים על איכות הסביבה: 7 נושאים שמעניינים בני נוער, ומשחק כיתתי חי שנפתח מברקוד.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -18,12 +18,11 @@
 
     <!-- ===== מצגת ===== -->
     <div id="deck" class="view">
-
-      <section class="slide s-cover" data-notes="שלום לכולם! בשיעורי המדעים אנחנו לומדים על איכות הסביבה, וקיבלנו משימה: לחשוב כמו מורים טובים בתיכון ולבחור נושאים שבאמת מעניינים בני נוער.">
+      <section class="slide s-cover" data-notes="שלום לכולם, אני רוי. בשיעורי המדעים אנחנו לומדים על איכות הסביבה, ובחרתי שבעה נושאים שמעניינים בני נוער. על כל נושא: נתון אחד שכדאי להכיר, ודבר אחד שאפשר לעשות.">
         <div class="cover-text">
-          <p class="kicker">שיעור מדעים · איכות הסביבה</p>
-          <h1>מה באמת מעניין<br>בני נוער<br>בסביבה?</h1>
-          <p class="sub">7 נושאים, נושא אחד לעומק, ומשחק בסוף</p>
+          <p class="cover-kicker">מצגת במדעים:</p>
+          <h1>איכות הסביבה</h1>
+          <p class="byline">רוי כהן</p>
         </div>
         <svg class="globe" viewBox="0 0 400 400" aria-hidden="true">
           <circle cx="200" cy="200" r="170" fill="#3fa9f5"/>
@@ -32,64 +31,159 @@
           <path d="M170 260c24-10 60-6 70 16 8 18-6 46-30 58-20 10-46 2-54-18-8-22-6-48 14-56z" fill="#5ccf7f"/>
           <path d="M300 250c16-4 30 8 28 24-2 14-20 24-32 16-12-8-12-36 4-40z" fill="#5ccf7f"/>
           <circle cx="200" cy="200" r="170" fill="none" stroke="#0c4a36" stroke-width="10"/>
-          <g transform="translate(236 196) rotate(12) scale(.95)">
-            <path d="M28 0 0 14-14 50 12 60V140H108V60l26-10-14-36L92 0C86 16 34 16 28 0Z" fill="#ff5d3a" stroke="#0c4a36" stroke-width="8" stroke-linejoin="round"/>
-            <text x="60" y="104" text-anchor="middle" font-size="30" font-weight="900" fill="#fff" font-family="Rubik, sans-serif">₪30</text>
+          <g transform="translate(268 18) rotate(18)">
+            <path d="M40 110C-6 84-8 26 40 0c48 26 46 84 0 110z" fill="#ffd23f" stroke="#0c4a36" stroke-width="8" stroke-linejoin="round"/>
+            <path d="M40 104V22M40 56l-16-14M40 78l18-16" stroke="#0c4a36" stroke-width="6" stroke-linecap="round" fill="none"/>
           </g>
         </svg>
       </section>
 
-      <section class="slide s-question" data-notes="השאלה שקיבלנו: מהם שבעה נושאים שמעניינים את הנוער, שהיינו מתמקדים בהם בתור מורים בתיכון? חיפשנו נושאים שקשורים לחיים שלנו: מה שאנחנו לובשים, מה שאנחנו אוכלים, והטלפון שביד.">
-        <p class="kicker">המשימה מהלוח</p>
-        <blockquote>אנחנו לומדים בתיכון במסגרת שיעורי מדעים על איכות הסביבה. <mark>מהם 7 נושאים שמעניינים את הנוער</mark> שהייתם מתמקדים בהם, בתור מורה מעולה בתיכון?</blockquote>
-        <ol class="steps3">
-          <li><b>בוחרים 7 נושאים</b><span>מה באמת מעניין בני נוער</span></li>
-          <li><b>בוחרים אחד וקוראים עליו</b><span>עובדות, מספרים, מקורות</span></li>
-          <li><b>מפתחים אותו לשיעור</b><span>כולל משחק לכיתה</span></li>
-        </ol>
-      </section>
-
-      <section class="slide s-topics" data-notes="אלה שבעת הנושאים שבחרנו: אופנה מהירה, טביעת הרגל הדיגיטלית, מיקרופלסטיק, פסולת אלקטרונית, אוכל וסביבה, גלי חום ומשבר האקלים, ומים בישראל.">
-        <h2>7 הנושאים שהיינו מלמדים</h2>
-        <div class="topics" id="topics"></div>
-      </section>
-
-      <section class="slide s-chosen" data-notes="מתוכם בחרנו באופנה מהירה. כמעט כולנו קונים בגדים זולים באינטרנט, ומעטים יודעים כמה הם עולים לסביבה. לדוגמה, כדי לייצר חולצת כותנה אחת צריך כ-2,700 ליטר מים. זה בערך מה שאדם אחד שותה בשנתיים וחצי.">
-        <div class="chosen-text">
-          <p class="kicker">הנושא שבחרנו</p>
-          <h2>אופנה מהירה</h2>
-          <ul class="why">
-            <li>כמעט כולנו קונים בגדים זולים באונליין</li>
-            <li>המחיר הסביבתי מוסתר מאיתנו</li>
-            <li>אפשר לשנות את זה כבר מחר בבוקר</li>
-          </ul>
+      <section class="slide s-topic" data-notes="נתחיל במה שאנחנו לובשים. לפי מחקר שחישב את טביעת המים של כותנה, ייצור של חולצת כותנה אחת דורש כ-2,700 ליטר מים, רובם לגידול הכותנה. הדרך הכי פשוטה לחסוך: לקנות פחות וללבוש יותר.">
+        <div class="tx">
+          <p class="kicker">נושא 1 מתוך 7 · אופנה מהירה</p>
+          <h2>כמה מים שותה חולצה אחת?</h2>
+          <div class="stat"><em>כ-</em><b>2,700</b><em>ליטר</em></div>
+          <p class="expl">מים לייצור חולצת כותנה אחת, מהשדה ועד החנות</p>
+          <p class="todo"><b>מה אפשר לעשות?</b>ללבוש יותר ולקנות פחות: יד שנייה, החלפות בגדים ותיקון.</p>
         </div>
-        <figure class="shirt">
-          <svg viewBox="0 0 300 300" aria-hidden="true">
-            <defs><clipPath id="shirtClip"><path d="M95 20 40 46 14 112l44 18v150h184V130l44-18-26-66-55-26c-8 24-102 24-110 0Z"/></clipPath></defs>
-            <path d="M95 20 40 46 14 112l44 18v150h184V130l44-18-26-66-55-26c-8 24-102 24-110 0Z" fill="#fff"/>
-            <g clip-path="url(#shirtClip)"><rect class="water" x="0" y="96" width="300" height="220" fill="#3fa9f5"/>
-              <path class="wave" d="M0 96q25-14 50 0t50 0 50 0 50 0 50 0 50 0v20H0Z" fill="#3fa9f5"/></g>
-            <path d="M95 20 40 46 14 112l44 18v150h184V130l44-18-26-66-55-26c-8 24-102 24-110 0Z" fill="none" stroke="#0c4a36" stroke-width="10" stroke-linejoin="round"/>
-          </svg>
-          <figcaption><b>2,700 ליטר</b><span>מים לחולצת כותנה אחת</span></figcaption>
-        </figure>
+        <svg class="art" viewBox="0 0 500 500" aria-hidden="true">
+          <circle cx="250" cy="250" r="240" fill="#13644a"/>
+          <defs><clipPath id="shirtClip"><path d="M195 120 140 146l-26 66 44 18v150h184V230l44-18-26-66-55-26c-8 24-102 24-110 0Z"/></clipPath></defs>
+          <path d="M195 120 140 146l-26 66 44 18v150h184V230l44-18-26-66-55-26c-8 24-102 24-110 0Z" fill="#fff"/>
+          <g clip-path="url(#shirtClip)"><rect x="0" y="196" width="500" height="220" fill="#3fa9f5"/>
+            <path class="wave" d="M0 196q25-14 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0 50 0v20H0Z" fill="#3fa9f5"/></g>
+          <path d="M195 120 140 146l-26 66 44 18v150h184V230l44-18-26-66-55-26c-8 24-102 24-110 0Z" fill="none" stroke="#ffd23f" stroke-width="8" stroke-linejoin="round"/>
+        </svg>
+        <p class="src">מקור: Chapagain ועמיתיו, Ecological Economics, 2006 (חולצה של 250 גרם)</p>
       </section>
 
-      <section class="slide s-facts" data-notes="כשקראנו על הנושא מצאנו עוד נתונים: ייצור הבגדים בעולם הוכפל תוך 14 שנים. כל שנייה, משאית זבל שלמה של בגדים נשרפת או נקברת. ובגדים סינתטיים משחררים בכביסה מיקרופלסטיק שמגיע לים.">
-        <h2>מה גילינו כשקראנו</h2>
-        <div class="facts">
-          <div class="fact"><b>פי 2</b><span>יותר בגדים יוצרו ב-2014 לעומת שנת 2000</span></div>
-          <div class="fact"><b>משאית</b><span>זבל של בגדים נשרפת או נקברת בכל שנייה</span></div>
-          <div class="fact"><b>35%</b><span>מהמיקרופלסטיק הראשוני בים מגיע מכביסה של בגדים סינתטיים</span></div>
-          <div class="fact"><b>מעל 50%</b><span>מהסיבים לבגדים הם פוליאסטר, כלומר פלסטיק</span></div>
+      <section class="slide s-topic" data-notes="כל סרטון, הודעה או שאלה לצ'אטבוט עוברים דרך מרכזי נתונים, ואלה צורכים חשמל. ב-2024 הם צרכו כ-1.5% מכל החשמל בעולם, ולפי הסוכנות הבינלאומית לאנרגיה הצריכה צפויה להכפיל את עצמה עד 2030.">
+        <div class="tx">
+          <p class="kicker">נושא 2 מתוך 7 · טביעת רגל דיגיטלית</p>
+          <h2>הענן לא באמת באוויר</h2>
+          <div class="stat"><em>כ-</em><b>1.5%</b></div>
+          <p class="expl">מכל החשמל בעולם נצרך ב-2024 במרכזי נתונים, והצריכה צפויה להכפיל את עצמה עד 2030</p>
+          <p class="todo"><b>מה אפשר לעשות?</b>לא להשאיר סטרימינג פועל ברקע, ולהשתמש בצ'אטבוטים כשבאמת צריך.</p>
         </div>
-        <p class="src">מקורות: McKinsey 2016 · Ellen MacArthur Foundation 2017 · IUCN 2017 · Textile Exchange 2023 · WWF</p>
+        <svg class="art" viewBox="0 0 500 500" aria-hidden="true">
+          <circle cx="250" cy="250" r="240" fill="#13644a"/>
+          <path d="M130 196a50 50 0 0 1 8-99 76 76 0 0 1 142-22 62 62 0 0 1 86 57 50 50 0 0 1-6 64z" fill="#fff"/>
+          <g fill="#0b3527">
+            <rect x="160" y="236" width="180" height="58" rx="10"/><rect x="160" y="304" width="180" height="58" rx="10"/><rect x="160" y="372" width="180" height="58" rx="10"/>
+          </g>
+          <g fill="#5ccf7f"><circle cx="186" cy="265" r="8"/><circle cx="186" cy="333" r="8"/><circle cx="186" cy="401" r="8"/></g>
+          <g stroke="#3d7a63" stroke-width="8" stroke-linecap="round"><path d="M226 265h90M226 333h90M226 401h90"/></g>
+          <path d="M268 112 226 176h34l-18 54 52-74h-36z" fill="#ffd23f" stroke="#0c4a36" stroke-width="6" stroke-linejoin="round"/>
+        </svg>
+        <p class="src">מקור: הסוכנות הבינלאומית לאנרגיה (IEA), Energy and AI, 2025</p>
       </section>
 
-      <section class="slide s-plan" data-notes="ככה היינו בונים את השיעור: פותחים בבדיקת התווית על הבגד שלכם, עוברים לחקר על המסע של זוג ג'ינס מהשדה ועד הפח, משחקים, מקיימים דיון על פתרונות כמו יד שנייה, החלפות ותיקון, ומסיימים באתגר: שבוע בלי לקנות בגדים.">
-        <h2>איך היינו מעבירים את השיעור · 45 דקות</h2>
-        <div class="plan" id="plan"></div>
+      <section class="slide s-topic" data-notes="כשמכבסים בגדים סינתטיים, כמו פוליאסטר, משתחררים מהם סיבים זעירים של פלסטיק שמגיעים בסוף לים. לפי IUCN, כ-35% מהמיקרופלסטיק הראשוני באוקיינוסים מגיע מכביסה כזאת.">
+        <div class="tx">
+          <p class="kicker">נושא 3 מתוך 7 · מיקרופלסטיק</p>
+          <h2>מה יוצא מהכביסה שלנו?</h2>
+          <div class="stat"><em>כ-</em><b>35%</b></div>
+          <p class="expl">מהמיקרופלסטיק הראשוני שמגיע לאוקיינוסים בא מכביסה של בגדים סינתטיים</p>
+          <p class="todo"><b>מה אפשר לעשות?</b>לכבס במכונה מלאה ובמים קרים יותר, ולקנות פחות בגדים סינתטיים.</p>
+        </div>
+        <svg class="art" viewBox="0 0 500 500" aria-hidden="true">
+          <circle cx="250" cy="250" r="240" fill="#13644a"/>
+          <rect x="120" y="70" width="220" height="270" rx="26" fill="#fff"/>
+          <rect x="120" y="70" width="220" height="54" rx="26" fill="#d7e8ff"/>
+          <circle cx="160" cy="97" r="10" fill="#ff5d3a"/><circle cx="194" cy="97" r="10" fill="#0c4a36"/>
+          <circle cx="230" cy="226" r="78" fill="#0b3527"/>
+          <circle cx="230" cy="226" r="62" fill="#3fa9f5"/>
+          <g fill="#ffd23f"><circle cx="208" cy="214" r="6"/><circle cx="246" cy="240" r="5"/><circle cx="226" cy="252" r="7"/><circle cx="256" cy="206" r="6"/></g>
+          <path d="M340 300h40v70" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M60 420q30-22 60 0t60 0 60 0 60 0 60 0 60 0 60 0" fill="none" stroke="#3fa9f5" stroke-width="14" stroke-linecap="round"/>
+          <g fill="#ffd23f"><circle cx="380" cy="392" r="6"/><circle cx="360" cy="404" r="5"/><circle cx="396" cy="410" r="5"/><circle cx="300" cy="408" r="5"/></g>
+        </svg>
+        <p class="src">מקור: IUCN, Primary Microplastics in the Oceans, 2017</p>
+      </section>
+
+      <section class="slide s-topic" data-notes="ב-2022 נוצרו בעולם 62 מיליון טון של פסולת אלקטרונית: טלפונים, מחשבים, כבלים ומטענים. רק כ-22% מזה נאספו ומוחזרו בצורה מתועדת. כל שנה נוספת עם אותו טלפון עוזרת.">
+        <div class="tx">
+          <p class="kicker">נושא 4 מתוך 7 · פסולת אלקטרונית</p>
+          <h2>לאן נעלמים הטלפונים הישנים?</h2>
+          <div class="stat"><b>62</b><em>מיליון טון</em></div>
+          <p class="expl">פסולת אלקטרונית נוצרה בעולם ב-2022, ורק כ-22% ממנה נאספו ומוחזרו בצורה מתועדת</p>
+          <p class="todo"><b>מה אפשר לעשות?</b>להחזיק את הטלפון יותר זמן, לתקן במקום להחליף, ולמסור מכשיר ישן לנקודת איסוף.</p>
+        </div>
+        <svg class="art" viewBox="0 0 500 500" aria-hidden="true">
+          <circle cx="250" cy="250" r="240" fill="#13644a"/>
+          <g transform="rotate(-16 170 280)"><rect x="110" y="170" width="120" height="220" rx="20" fill="#0b3527"/><rect x="122" y="192" width="96" height="170" rx="8" fill="#3d7a63"/></g>
+          <g transform="rotate(14 330 280)"><rect x="270" y="170" width="120" height="220" rx="20" fill="#0b3527"/><rect x="282" y="192" width="96" height="170" rx="8" fill="#3d7a63"/></g>
+          <rect x="185" y="110" width="130" height="240" rx="22" fill="#10231b"/>
+          <rect x="198" y="134" width="104" height="186" rx="8" fill="#3fa9f5"/>
+          <path d="M222 150l30 50-14 24 36 60" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="none" stroke="#ffd23f" stroke-width="16" stroke-linecap="round"><path d="M150 410a120 70 0 0 0 200 0"/></g>
+          <path d="M352 384l12 40-40-6z" fill="#ffd23f"/>
+        </svg>
+        <p class="src">מקור: Global E-waste Monitor 2024 (ITU ו-UNITAR)</p>
+      </section>
+
+      <section class="slide s-topic" data-notes="לפי ארגון המזון והחקלאות של האו&quot;ם, כשליש מהמזון שמיוצר בעולם בשביל בני אדם הולך לאיבוד או נזרק. ואיתו הולכים לפח גם המים, האדמה והאנרגיה שהושקעו בו.">
+        <div class="tx">
+          <p class="kicker">נושא 5 מתוך 7 · אוכל וסביבה</p>
+          <h2>כמה מהאוכל לא מגיע לצלחת?</h2>
+          <div class="stat"><em>כ-</em><b>1/3</b></div>
+          <p class="expl">מהמזון שמיוצר בעולם בשביל בני אדם הולך לאיבוד או נזרק</p>
+          <p class="todo"><b>מה אפשר לעשות?</b>לקנות ולבשל כמה שצריך, ולאכול את השאריות.</p>
+        </div>
+        <svg class="art" viewBox="0 0 500 500" aria-hidden="true">
+          <circle cx="250" cy="250" r="240" fill="#13644a"/>
+          <circle cx="240" cy="260" r="150" fill="#fff"/>
+          <circle cx="240" cy="260" r="112" fill="#e3f7ec"/>
+          <path d="M240 260V148A112 112 0 1 1 143 316Z" fill="#ffd23f"/>
+          <path d="M240 260 143 316A112 112 0 0 1 240 148Z" fill="none" stroke="#9cc9b4" stroke-width="5" stroke-dasharray="14 10"/>
+          <g transform="translate(-36 -22)"><path d="M240 260 143 316A112 112 0 0 1 240 148Z" fill="#ff5d3a"/></g>
+          <g fill="#5ccf7f"><circle cx="300" cy="220" r="16"/><circle cx="270" cy="320" r="14"/><circle cx="320" cy="290" r="12"/></g>
+        </svg>
+        <p class="src">מקור: ארגון המזון והחקלאות של האו"ם (FAO), Global Food Losses and Food Waste, 2011</p>
+      </section>
+
+      <section class="slide s-topic" data-notes="וזה קורה גם אצלנו. לפי השירות המטאורולוגי, הטמפרטורה הממוצעת בישראל עלתה בכ-1.4 מעלות בין 1950 ל-2017, ורוב העלייה הייתה בשלושים השנים האחרונות. כלומר יותר ימים חמים במיוחד ויותר גלי חום.">
+        <div class="tx">
+          <p class="kicker">נושא 6 מתוך 7 · אקלים וגלי חום בישראל</p>
+          <h2>ישראל מתחממת</h2>
+          <div class="stat"><em>כ-</em><b>+1.4°</b></div>
+          <p class="expl">עלייה בטמפרטורה הממוצעת בישראל בין 1950 ל-2017, ורובה בשלושים השנים האחרונות</p>
+          <p class="todo"><b>מה אפשר לעשות?</b>ללכת ברגל או באופניים, לנסוע בתחבורה ציבורית, ולא להגזים עם המזגן.</p>
+        </div>
+        <svg class="art" viewBox="0 0 500 500" aria-hidden="true">
+          <circle cx="250" cy="250" r="240" fill="#13644a"/>
+          <g fill="#ffd23f"><circle cx="330" cy="170" r="70"/>
+            <g stroke="#ffd23f" stroke-width="14" stroke-linecap="round"><path d="M330 66v-22M330 296v-22M226 170h-22M456 170h-22M256 96l-14-14M418 258l-14-14M404 96l14-14"/></g></g>
+          <path d="M170 90a34 34 0 0 1 68 0v190a60 60 0 1 1-68 0z" fill="#fff" stroke="#0b3527" stroke-width="8"/>
+          <path d="M190 160h28v136a40 40 0 1 1-28 0z" fill="#ff5d3a"/>
+          <circle cx="204" cy="330" r="34" fill="#ff5d3a"/>
+          <g stroke="#0b3527" stroke-width="5" stroke-linecap="round"><path d="M238 120h16M238 160h16M238 200h16M238 240h16"/></g>
+        </svg>
+        <p class="src">מקור: השירות המטאורולוגי, שינוי האקלים בישראל, 2019</p>
+      </section>
+
+      <section class="slide s-topic" data-notes="רוב מי השתייה שלנו כבר מגיעים מהתפלה של מי ים, אבל ים המלח ממשיך להתייבש. לפי מבקר המדינה, המפלס שלו יורד בכ-1.15 מטר בכל שנה, ולאורך החוף נפתחים בולענים.">
+        <div class="tx">
+          <p class="kicker">נושא 7 מתוך 7 · מים בישראל</p>
+          <h2>ים המלח הולך ונעלם</h2>
+          <div class="stat"><em>כ-</em><b>1.15</b><em>מטר</em></div>
+          <p class="expl">בכל שנה יורד מפלס ים המלח, ולאורך החוף נפתחים בולענים</p>
+          <p class="todo"><b>מה אפשר לעשות?</b>לחסוך במים בבית: מקלחת קצרה וברז סגור. גם התפלה צורכת הרבה אנרגיה.</p>
+        </div>
+        <svg class="art" viewBox="0 0 500 500" aria-hidden="true">
+          <circle cx="250" cy="250" r="240" fill="#13644a"/>
+          <defs><clipPath id="seaClip"><circle cx="250" cy="250" r="240"/></clipPath></defs>
+          <g clip-path="url(#seaClip)">
+            <path d="M0 150 L190 150 L330 470 L0 470Z" fill="#e8c99a"/>
+            <g stroke="#fff" stroke-width="6" stroke-dasharray="16 12" opacity=".85"><path d="M0 196h210M0 246h232M0 296h254M0 346h276"/></g>
+            <path d="M296 392 L500 392 L500 500 L250 500Z" fill="#3fa9f5"/>
+            <path d="M296 392 L500 392" stroke="#fff" stroke-width="6"/>
+            <g fill="#fff"><circle cx="360" cy="430" r="7"/><circle cx="420" cy="452" r="6"/><circle cx="470" cy="420" r="5"/></g>
+          </g>
+          <path d="M392 150v170" stroke="#ff5d3a" stroke-width="18" stroke-linecap="round"/>
+          <path d="M352 300l40 52 40-52z" fill="#ff5d3a"/>
+        </svg>
+        <p class="src">מקור: מבקר המדינה, דוח על ירידת מפלס ים המלח, 2026</p>
       </section>
 
       <section class="slide s-go" data-notes="ועכשיו תורכם! תוציאו טלפונים, תסרקו את הברקוד, ובואו נראה מי אוסף הכי הרבה עלים.">
