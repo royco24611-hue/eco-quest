@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ציד העלים: איכות הסביבה</title>
+<meta name="description" content="מצגת קצרה על איכות הסביבה ומשחק כיתתי חי: סורקים ברקוד, עונים על שאלות ופותחים תיבות הפתעה.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ מחשב הכיתה: מצגת + משחק ============ -->
+<div id="host" hidden>
+  <div id="stage" class="stage">
+
+    <!-- ===== מצגת ===== -->
+    <div id="deck" class="view">
+
+      <section class="slide s-cover" data-notes="שלום לכולם! בשיעורי המדעים אנחנו לומדים על איכות הסביבה, וקיבלנו משימה: לחשוב כמו מורים טובים בתיכון ולבחור נושאים שבאמת מעניינים בני נוער.">
+        <div class="cover-text">
+          <p class="kicker">שיעור מדעים · איכות הסביבה</p>
+          <h1>מה באמת מעניין<br>בני נוער<br>בסביבה?</h1>
+          <p class="sub">7 נושאים, נושא אחד לעומק, ומשחק בסוף</p>
+        </div>
+        <svg class="globe" viewBox="0 0 400 400" aria-hidden="true">
+          <circle cx="200" cy="200" r="170" fill="#3fa9f5"/>
+          <path d="M90 120c30-30 80-40 110-20 20 14 10 40-14 46-30 8-26 40-56 46-26 6-50-10-56-34-4-16 4-28 16-38z" fill="#5ccf7f"/>
+          <path d="M230 90c40 0 90 24 100 66 6 26-20 30-36 22-18-10-40 4-44 24-6 26-40 30-50 6-10-24 10-36 4-60-4-20 4-58 26-58z" fill="#5ccf7f"/>
+          <path d="M170 260c24-10 60-6 70 16 8 18-6 46-30 58-20 10-46 2-54-18-8-22-6-48 14-56z" fill="#5ccf7f"/>
+          <path d="M300 250c16-4 30 8 28 24-2 14-20 24-32 16-12-8-12-36 4-40z" fill="#5ccf7f"/>
+          <circle cx="200" cy="200" r="170" fill="none" stroke="#0c4a36" stroke-width="10"/>
+          <g transform="translate(236 196) rotate(12) scale(.95)">
+            <path d="M28 0 0 14-14 50 12 60V140H108V60l26-10-14-36L92 0C86 16 34 16 28 0Z" fill="#ff5d3a" stroke="#0c4a36" stroke-width="8" stroke-linejoin="round"/>
+            <text x="60" y="104" text-anchor="middle" font-size="30" font-weight="900" fill="#fff" font-family="Rubik, sans-serif">₪30</text>
+          </g>
+        </svg>
+      </section>
+
+      <section class="slide s-question" data-notes="השאלה שקיבלנו: מהם שבעה נושאים שמעניינים את הנוער, שהיינו מתמקדים בהם בתור מורים בתיכון? חיפשנו נושאים שקשורים לחיים שלנו: מה שאנחנו לובשים, מה שאנחנו אוכלים, והטלפון שביד.">
+        <p class="kicker">המשימה מהלוח</p>
+        <blockquote>אנחנו לומדים בתיכון במסגרת שיעורי מדעים על איכות הסביבה. <mark>מהם 7 נושאים שמעניינים את הנוער</mark> שהייתם מתמקדים בהם, בתור מורה מעולה בתיכון?</blockquote>
+        <ol class="steps3">
+          <li><b>בוחרים 7 נושאים</b><span>מה באמת מעניין בני נוער</span></li>
+          <li><b>בוחרים אחד וקוראים עליו</b><span>עובדות, מספרים, מקורות</span></li>
+          <li><b>מפתחים אותו לשיעור</b><span>כולל משחק לכיתה</span></li>
+        </ol>
+      </section>
+
+      <section class="slide s-topics" data-notes="אלה שבעת הנושאים שבחרנו: אופנה מהירה, טביעת הרגל הדיגיטלית, מיקרופלסטיק, פסולת אלקטרונית, אוכל וסביבה, גלי חום ומשבר האקלים, ומים בישראל.">
+        <h2>7 הנושאים שהיינו מלמדים</h2>
+        <div class="topics" id="topics"></div>
+      </section>
+
+      <section class="slide s-chosen" data-notes="מתוכם בחרנו באופנה מהירה. כמעט כולנו קונים בגדים זולים באינטרנט, ומעטים יודעים כמה הם עולים לסביבה. לדוגמה, כדי לייצר חולצת כותנה אחת צריך כ-2,700 ליטר מים. זה בערך מה שאדם אחד שותה בשנתיים וחצי.">
+        <div class="chosen-text">
+          <p class="kicker">הנושא שבחרנו</p>
+          <h2>אופנה מהירה</h2>
+          <ul class="why">
+            <li>כמעט כולנו קונים בגדים זולים באונליין</li>
+            <li>המחיר הסביבתי מוסתר מאיתנו</li>
+            <li>אפשר לשנות את זה כבר מחר בבוקר</li>
+          </ul>
+        </div>
+        <figure class="shirt">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <defs><clipPath id="shirtClip"><path d="M95 20 40 46 14 112l44 18v150h184V130l44-18-26-66-55-26c-8 24-102 24-110 0Z"/></clipPath></defs>
+            <path d="M95 20 40 46 14 112l44 18v150h184V130l44-18-26-66-55-26c-8 24-102 24-110 0Z" fill="#fff"/>
+            <g clip-path="url(#shirtClip)"><rect class="water" x="0" y="96" width="300" height="220" fill="#3fa9f5"/>
+              <path class="wave" d="M0 96q25-14 50 0t50 0 50 0 50 0 50 0 50 0v20H0Z" fill="#3fa9f5"/></g>
+            <path d="M95 20 40 46 14 112l44 18v150h184V130l44-18-26-66-55-26c-8 24-102 24-110 0Z" fill="none" stroke="#0c4a36" stroke-width="10" stroke-linejoin="round"/>
+          </svg>
+          <figcaption><b>2,700 ליטר</b><span>מים לחולצת כותנה אחת</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="slide s-facts" data-notes="כשקראנו על הנושא מצאנו עוד נתונים: ייצור הבגדים בעולם הוכפל תוך 14 שנים. כל שנייה, משאית זבל שלמה של בגדים נשרפת או נקברת. ובגדים סינתטיים משחררים בכביסה מיקרופלסטיק שמגיע לים.">
+        <h2>מה גילינו כשקראנו</h2>
+        <div class="facts">
+          <div class="fact"><b>פי 2</b><span>יותר בגדים יוצרו ב-2014 לעומת שנת 2000</span></div>
+          <div class="fact"><b>משאית</b><span>זבל של בגדים נשרפת או נקברת בכל שנייה</span></div>
+          <div class="fact"><b>35%</b><span>מהמיקרופלסטיק הראשוני בים מגיע מכביסה של בגדים סינתטיים</span></div>
+          <div class="fact"><b>מעל 50%</b><span>מהסיבים לבגדים הם פוליאסטר, כלומר פלסטיק</span></div>
+        </div>
+        <p class="src">מקורות: McKinsey 2016 · Ellen MacArthur Foundation 2017 · IUCN 2017 · Textile Exchange 2023 · WWF</p>
+      </section>
+
+      <section class="slide s-plan" data-notes="ככה היינו בונים את השיעור: פותחים בבדיקת התווית על הבגד שלכם, עוברים לחקר על המסע של זוג ג'ינס מהשדה ועד הפח, משחקים, מקיימים דיון על פתרונות כמו יד שנייה, החלפות ותיקון, ומסיימים באתגר: שבוע בלי לקנות בגדים.">
+        <h2>איך היינו מעבירים את השיעור · 45 דקות</h2>
+        <div class="plan" id="plan"></div>
+      </section>
+
+      <section class="slide s-go" data-notes="ועכשיו תורכם! תוציאו טלפונים, תסרקו את הברקוד, ובואו נראה מי אוסף הכי הרבה עלים.">
+        <p class="kicker">ציד העלים</p>
+        <h1>עכשיו תורכם!</h1>
+        <p class="sub">מוציאים טלפון, סורקים ברקוד, עונים נכון ופותחים תיבות הפתעה</p>
+        <button class="big" data-go="lobby">פותחים את המשחק</button>
+      </section>
+
+      <div class="notes" id="notes" hidden><b>מה להגיד:</b> <span id="notesText"></span></div>
+    </div>
+
+    <!-- ===== לובי: ברקוד ===== -->
+    <div id="lobby" class="view" hidden>
+      <div class="lobby-join">
+        <h2>סורקים ומצטרפים!</h2>
+        <div class="qr" id="qr"></div>
+        <p class="code">קוד המשחק: <b id="codeTxt"></b></p>
+        <p class="url" id="urlTxt"></p>
+      </div>
+      <div class="lobby-side">
+        <div class="lobby-head">
+          <h3>בכיתה: <span id="pCount">0</span> שחקנים</h3>
+          <p class="net" id="netHost">מתחבר לשרת המשחק…</p>
+        </div>
+        <div class="players" id="lobbyPlayers"><p class="empty">מחכים לשחקן הראשון…</p></div>
+        <p class="hint">שם לא מתאים? לוחצים עליו כדי להסיר אותו.</p>
+        <div class="dur" role="group" aria-label="אורך המשחק">
+          <span>אורך המשחק:</span>
+          <button data-dur="300">5 דק׳</button><button data-dur="420" class="on">7 דק׳</button><button data-dur="600">10 דק׳</button>
+        </div>
+        <button class="big" id="startBtn">מתחילים!</button>
+      </div>
+    </div>
+
+    <!-- ===== משחק חי ===== -->
+    <div id="live" class="view" hidden>
+      <header class="live-head">
+        <div class="timer" id="timer">7:00</div>
+        <div class="live-stats"><b id="liveCount">0</b> שחקנים · <b id="liveAcc">0%</b> תשובות נכונות</div>
+        <div class="mini-join"><div id="qrMini"></div><span>הצטרפות: <b id="codeMini"></b></span></div>
+      </header>
+      <div class="live-body">
+        <div class="board" id="board"></div>
+        <aside class="feed"><h3>קורה עכשיו</h3><ul id="feed"></ul></aside>
+      </div>
+      <button class="ghost endnow" id="endNow">לסיים עכשיו</button>
+    </div>
+
+    <!-- ===== סיום ===== -->
+    <div id="final" class="view" hidden>
+      <h2>האלופים של ציד העלים</h2>
+      <div class="podium" id="podium"></div>
+      <div class="final-low">
+        <ol class="rest" id="rest"></ol>
+        <div class="hardest" id="hardest"></div>
+      </div>
+      <div class="final-btns">
+        <button class="big" id="againBtn">סיבוב נוסף</button>
+        <button class="ghost" data-go="deck">חזרה למצגת</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="ctrl" id="ctrl">
+    <button id="prevBtn" aria-label="שקופית קודמת">→</button>
+    <span id="slideNo">1 / 7</span>
+    <button id="nextBtn" aria-label="שקופית הבאה">←</button>
+    <button id="notesBtn">מה להגיד</button>
+    <button data-go="deck">מצגת</button>
+    <button data-go="lobby">משחק</button>
+    <button id="fsBtn">מסך מלא</button>
+  </nav>
+</div>
+
+<!-- ============ טלפון של תלמיד ============ -->
+<div id="phone" hidden>
+  <div class="pv" id="pJoin">
+    <h1 class="logo">ציד העלים</h1>
+    <p class="lead">איכות הסביבה · משחק כיתתי</p>
+    <p class="warn" id="joinMsg" hidden></p>
+    <label for="nameIn">איך קוראים לכם?</label>
+    <input id="nameIn" maxlength="14" autocomplete="off" placeholder="שם או כינוי">
+    <p class="lbl">בחרו דמות</p>
+    <div class="avs" id="avPick"></div>
+    <button class="big" id="joinBtn">נכנסים!</button>
+  </div>
+
+  <div class="pv" id="pWait" hidden>
+    <div class="me-big" id="meBig"></div>
+    <h2 id="meName"></h2>
+    <p class="lead">אתם בפנים! מחכים שהמשחק יתחיל…</p>
+    <p class="net" id="netPhone">מתחבר…</p>
+    <button class="ghost" id="soloBtn" hidden>לשחק לבד בינתיים (5 דקות)</button>
+  </div>
+
+  <div class="pv" id="pPlay" hidden>
+    <header class="ptop">
+      <span class="pme" id="pMe"></span>
+      <span class="leaves" id="pScore">0</span>
+      <span class="ptime" id="pTime">0:00</span>
+    </header>
+    <div class="qbox">
+      <p class="qtag" id="qTag"></p>
+      <h2 id="qText"></h2>
+    </div>
+    <div class="ans" id="ans"></div>
+
+    <div class="sheet" id="sheet" hidden>
+      <h2 id="fbTitle"></h2>
+      <p class="fbfact" id="fbFact"></p>
+      <div class="chests" id="chests"></div>
+      <div class="reveal" id="reveal" hidden><b id="revBig"></b><span id="revSub"></span></div>
+      <div class="targets" id="targets" hidden></div>
+      <button class="big" id="nextQ" hidden>לשאלה הבאה</button>
+    </div>
+  </div>
+
+  <div class="pv" id="pEnd" hidden>
+    <h2>הזמן נגמר!</h2>
+    <div class="me-big" id="endAv"></div>
+    <p class="endscore"><b id="endScore">0</b> עלים</p>
+    <p class="lead" id="endRank"></p>
+    <p class="lead small">מחכים לסיבוב הבא? המסך יתעדכן לבד.</p>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+</div>
+
+<script src="vendor/qrcode.js"></script>
+<script src="vendor/mqtt.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
